@@ -5,6 +5,8 @@ import sitemap from '@astrojs/sitemap';
 // build time. Locally, and once a custom domain is attached, it stays '/'.
 const site = process.env.SITE_URL ?? 'https://neuroinformaticslab.com';
 const base = process.env.SITE_BASE ?? '/';
+// Astro does not apply `base` to redirect destinations, so do it here.
+const basePath = base.replace(/\/$/, '');
 
 // Short links served as static redirect pages. GitHub Pages cannot send real
 // 3xx headers, so Astro emits an HTML page with a meta refresh.
@@ -33,6 +35,11 @@ const redirects = {
   '/midterms2026': {
     status: 301,
     destination: 'https://lawrencelu0904.github.io/kalshi_midterm_prediction/',
+  },
+  // Old Squarespace course URL, shared before the term-based routes existed.
+  '/neuroinformatics-cs-gy-9223-spring26': {
+    status: 301,
+    destination: `${basePath}/neuroinformatics/spring-2026/`,
   },
 };
 
