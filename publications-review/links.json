@@ -1,0 +1,820 @@
+{
+  "generatedAt": "2026-12-02T12:06:32+00:00",
+  "total": 81,
+  "ok": 62,
+  "blocked": 12,
+  "errors": 0,
+  "other": 7,
+  "links": [
+    {
+      "year": "2026",
+      "title": "Learning Neuronal Wiring Rules from Morphological Token Sequences",
+      "link": "https://neurips.cc/virtual/2026/poster/153800",
+      "doi": "",
+      "status": 200,
+      "final": "https://neurips.cc/virtual/2026/loc/sydney/poster/153800",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2026",
+      "title": "Geometry-Aware Self-Supervised Electrophysiology Representation Learning",
+      "link": "https://neurips.cc/virtual/2026/poster/150561",
+      "doi": "",
+      "status": 200,
+      "final": "https://neurips.cc/virtual/2026/loc/sydney/poster/150561",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2026",
+      "title": "Exploiting correlations across trials and behavioral sessions to improve neural decoding",
+      "link": "https://doi.org/10.1016/j.neuron.2025.10.026",
+      "doi": "10.1016/j.neuron.2025.10.026",
+      "status": 200,
+      "final": "https://linkinghub.elsevier.com/retrieve/pii/S0896627325008074",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2026",
+      "title": "Age-related changes in behavioural and neural variability in a decision-making task",
+      "link": "https://doi.org/10.1038/s41467-026-74227-1",
+      "doi": "10.1038/s41467-026-74227-1",
+      "status": 200,
+      "final": "https://www.nature.com/articles/s41467-026-74227-1?error=cookies_not_supported&code=72afe58e-89b4-42d3-a80f-cdfe5d9db1b8",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2026",
+      "title": "A transcriptomic axis aligns with in vivo functional dynamics in hippocampal inhibitory circuits",
+      "link": "https://doi.org/10.64898/2026.04.07.716935",
+      "doi": "10.64898/2026.04.07.716935",
+      "status": 200,
+      "final": "https://www.biorxiv.org/content/10.64898/2026.04.07.716935v1",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2026",
+      "title": "2P-NucTag: On-demand phototagging for molecular analysis of functionally identified cortical neurons",
+      "link": "https://doi.org/10.1016/j.neuron.2026.03.016",
+      "doi": "10.1016/j.neuron.2026.03.016",
+      "status": 200,
+      "final": "https://linkinghub.elsevier.com/retrieve/pii/S0896627326001807",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2025",
+      "title": "WormID-Bench: A Benchmark for Whole-Brain Activity Extraction in C. elegans",
+      "link": "https://doi.org/10.1101/2025.01.06.631621",
+      "doi": "10.1101/2025.01.06.631621",
+      "status": 200,
+      "final": "https://www.biorxiv.org/content/10.1101/2025.01.06.631621v4",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2025",
+      "title": "Sex‐specific patterns of a machine learning‐derived Alzheimer's brain atrophy imaging signature in participants without diagnosed cognitive impairment: A multi‐cohort study",
+      "link": "https://doi.org/10.1002/alz70856_098833",
+      "doi": "10.1002/alz70856_098833",
+      "status": 403,
+      "final": "https://alz-journals.onlinelibrary.wiley.com/doi/10.1002/alz70856_098833",
+      "blocked": true,
+      "error": ""
+    },
+    {
+      "year": "2025",
+      "title": "Self supervised learning for in vivo localization of microelectrode arrays using raw local field potential",
+      "link": "https://papers.nips.cc/paper_files/paper/2025/hash/b408053531ce6fd66a96bc3a86527bb9-Abstract-Conference.html",
+      "doi": "10.52202/085713-4142",
+      "status": 200,
+      "final": "https://papers.nips.cc/paper_files/paper/2025/hash/b408053531ce6fd66a96bc3a86527bb9-Abstract-Conference.html",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2025",
+      "title": "Predicting Functional Brain Connectivity with Context-Aware Deep Neural Networks",
+      "link": "https://papers.nips.cc/paper_files/paper/2025/hash/7f09298fd090c13c5583549d22ec1158-Abstract-Conference.html",
+      "doi": "10.52202/085713-2933",
+      "status": 200,
+      "final": "https://papers.nips.cc/paper_files/paper/2025/hash/7f09298fd090c13c5583549d22ec1158-Abstract-Conference.html",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2025",
+      "title": "Neuroimaging endophenotypes reveal underlying mechanisms and genetic factors contributing to progression and development of four brain disorders",
+      "link": "https://doi.org/10.1038/s41551-025-01412-w",
+      "doi": "10.1038/s41551-025-01412-w",
+      "status": 200,
+      "final": "https://www.nature.com/articles/s41551-025-01412-w?error=cookies_not_supported&code=c1e1d809-c2fb-48ef-ab82-0cb3f8c622ff",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2025",
+      "title": "Integrating bulk and single cell RNA-seq refines transcriptomic profiles of individual C. elegans neurons",
+      "link": "https://doi.org/10.7554/elife.106183.1",
+      "doi": "10.7554/elife.106183.1",
+      "status": 200,
+      "final": "https://elifesciences.org/reviewed-preprints/106183v1",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2025",
+      "title": "Human single neural and columnar dynamics recorded by intraoperative high-density penetrating electrodes",
+      "link": "https://doi.org/10.1016/j.nsa.2025.105433",
+      "doi": "10.1016/j.nsa.2025.105433",
+      "status": 200,
+      "final": "https://linkinghub.elsevier.com/retrieve/pii/S2772408525000250",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2025",
+      "title": "Decoding neuronal wiring by joint inference of cell identity and synaptic connectivity",
+      "link": "https://doi.org/10.1101/2025.03.04.640006",
+      "doi": "10.1101/2025.03.04.640006",
+      "status": 200,
+      "final": "https://www.biorxiv.org/content/10.1101/2025.03.04.640006v1",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2025",
+      "title": "DREDge: robust motion correction for high-density extracellular recordings across species",
+      "link": "https://doi.org/10.1038/s41592-025-02614-5",
+      "doi": "10.1038/s41592-025-02614-5",
+      "status": 200,
+      "final": "https://www.nature.com/articles/s41592-025-02614-5?error=cookies_not_supported&code=9b25c6c1-7827-4ded-9a2e-c484677055f4",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2025",
+      "title": "CellSpliceNet: Interpretable Multimodal Modeling of Alternative Splicing Across Neurons in C. elegans",
+      "link": "https://doi.org/10.1101/2025.06.22.660966",
+      "doi": "10.1101/2025.06.22.660966",
+      "status": 200,
+      "final": "https://www.biorxiv.org/content/10.1101/2025.06.22.660966v1",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2025",
+      "title": "CellSpliceNet for Interpretable Multimodal Modeling of Alternative Splicing Across Neurons in C. elegans",
+      "link": "https://doi.org/10.21203/rs.3.rs-7609872/v1",
+      "doi": "10.21203/rs.3.rs-7609872/v1",
+      "status": 200,
+      "final": "https://www.researchsquare.com/article/rs-7609872/v1",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2025",
+      "title": "Alternative splicing across the C. elegans nervous system",
+      "link": "https://doi.org/10.1038/s41467-025-58293-5",
+      "doi": "10.1038/s41467-025-58293-5",
+      "status": 200,
+      "final": "https://www.nature.com/articles/s41467-025-58293-5?error=cookies_not_supported&code=9c27dab8-f12c-4fdb-a79b-c879b14118bd",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2025",
+      "title": "A gene expression atlas of a juvenile nervous system",
+      "link": "https://doi.org/10.1101/2025.11.21.689793",
+      "doi": "10.1101/2025.11.21.689793",
+      "status": 200,
+      "final": "https://www.biorxiv.org/content/10.1101/2025.11.21.689793v4",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2025",
+      "title": "A brain-wide map of neural activity during complex behaviour",
+      "link": "https://doi.org/10.1038/s41586-025-09235-0",
+      "doi": "10.1038/s41586-025-09235-0",
+      "status": 200,
+      "final": "https://www.nature.com/articles/s41586-025-09235-0?error=cookies_not_supported&code=19983b69-6b6f-42c3-9c48-6daaa0d95387",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2024",
+      "title": "Lightning Pose: improved animal pose estimation via semi-supervised learning, Bayesian ensembling and cloud-native open-source tools",
+      "link": "https://doi.org/10.1038/s41592-024-02319-1",
+      "doi": "10.1038/s41592-024-02319-1",
+      "status": 200,
+      "final": "https://www.nature.com/articles/s41592-024-02319-1?error=cookies_not_supported&code=a5fbba74-a6f2-407f-a705-f18468d8ea83",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2024",
+      "title": "Genetic and clinical correlates of two neuroanatomical AI dimensions in the Alzheimer’s disease continuum",
+      "link": "https://doi.org/10.1038/s41398-024-03121-5",
+      "doi": "10.1038/s41398-024-03121-5",
+      "status": 200,
+      "final": "https://www.nature.com/articles/s41398-024-03121-5?error=cookies_not_supported&code=2199ad30-9feb-49aa-a516-013de9160e09",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2024",
+      "title": "Disorganized Inhibitory Dynamics in Hippocampal area CA1 of 22q11.2 Deletion Mutant Mice",
+      "link": "https://doi.org/10.1101/2024.04.28.591464",
+      "doi": "10.1101/2024.04.28.591464",
+      "status": 200,
+      "final": "https://www.biorxiv.org/content/10.1101/2024.04.28.591464v3",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2023",
+      "title": "Subtyping brain diseases from imaging data",
+      "link": "https://doi.org/10.1007/978-1-0716-3195-9_16",
+      "doi": "10.1007/978-1-0716-3195-9_16",
+      "status": 200,
+      "final": "https://link.springer.com/protocol/10.1007/978-1-0716-3195-9_16?error=cookies_not_supported&code=5b202edc-3543-4769-938b-daaf5ad38f50",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2023",
+      "title": "Robust online multiband drift estimation in electrophysiology data",
+      "link": "https://doi.org/10.1109/icassp49357.2023.10095487",
+      "doi": "10.1109/icassp49357.2023.10095487",
+      "status": 202,
+      "final": "https://ieeexplore.ieee.org/document/10095487/",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2023",
+      "title": "Psychosis brain subtypes validated in first-episode cohorts and related to illness remission: results from the PHENOM consortium",
+      "link": "https://doi.org/10.1038/s41380-023-02069-0",
+      "doi": "10.1038/s41380-023-02069-0",
+      "status": 200,
+      "final": "https://www.nature.com/articles/s41380-023-02069-0?error=cookies_not_supported&code=f78b0db8-a88e-476a-848c-c29cb3b222dc",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2023",
+      "title": "Neuroimaging-AI endophenotypes reveal underlying mechanisms and genetic factors contributing to progression and development of four brain disorders",
+      "link": "https://doi.org/10.1101/2023.08.16.23294179",
+      "doi": "10.1101/2023.08.16.23294179",
+      "status": 403,
+      "final": "http://medrxiv.org/lookup/doi/10.1101/2023.08.16.23294179",
+      "blocked": true,
+      "error": ""
+    },
+    {
+      "year": "2023",
+      "title": "Multimodal microscopy image alignment using spatial and shape information and a branch-and-bound algorithm",
+      "link": "https://doi.org/10.1109/icassp49357.2023.10096185",
+      "doi": "10.1109/icassp49357.2023.10096185",
+      "status": 202,
+      "final": "https://ieeexplore.ieee.org/document/10096185/",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2023",
+      "title": "Modified Neuropixels probes for recording human neurophysiology in the operating room",
+      "link": "https://doi.org/10.1038/s41596-023-00871-2",
+      "doi": "10.1038/s41596-023-00871-2",
+      "status": 200,
+      "final": "https://www.nature.com/articles/s41596-023-00871-2?error=cookies_not_supported&code=44fc6724-15c9-422d-9eca-27904bc70be7",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2023",
+      "title": "Learning Probabilistic Piecewise Rigid Atlases of Model Organisms via Generative Deep Networks",
+      "link": "https://doi.org/10.1007/978-3-031-34048-2_26",
+      "doi": "10.1007/978-3-031-34048-2_26",
+      "status": 200,
+      "final": "https://link.springer.com/chapter/10.1007/978-3-031-34048-2_26?error=cookies_not_supported&code=3e9079ad-130a-45bc-8108-6a9573144e9a",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2023",
+      "title": "Bypassing spike sorting: Density-based decoding using spike localization from dense multielectrode probes",
+      "link": "https://papers.nips.cc/paper_files/paper/2023/hash/f499387f191d6be56e68966181095878-Abstract-Conference.html",
+      "doi": "10.1101/2023.09.21.558869",
+      "status": 200,
+      "final": "https://papers.nips.cc/paper_files/paper/2023/hash/f499387f191d6be56e68966181095878-Abstract-Conference.html",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2023",
+      "title": "Assessment of neuroanatomical endophenotypes of autism spectrum disorder and association with characteristics of individuals with schizophrenia and the general population",
+      "link": "https://doi.org/10.1001/jamapsychiatry.2023.0409",
+      "doi": "10.1001/jamapsychiatry.2023.0409",
+      "status": 403,
+      "final": "https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2803140",
+      "blocked": true,
+      "error": ""
+    },
+    {
+      "year": "2023",
+      "title": "A modular architecture for organizing, processing and sharing neurophysiology data",
+      "link": "https://doi.org/10.1038/s41592-022-01742-6",
+      "doi": "10.1038/s41592-022-01742-6",
+      "status": 200,
+      "final": "https://www.nature.com/articles/s41592-022-01742-6?error=cookies_not_supported&code=8e082226-8a01-40e3-9f52-6216272bd7dd",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2022",
+      "title": "Schizophrenia imaging signatures and their associations with cognition, psychopathology, and genetics in the general population",
+      "link": "https://doi.org/10.1176/appi.ajp.21070686",
+      "doi": "10.1176/appi.ajp.21070686",
+      "status": 403,
+      "final": "https://psychiatryonline.org/doi/10.1176/appi.ajp.21070686",
+      "blocked": true,
+      "error": ""
+    },
+    {
+      "year": "2022",
+      "title": "P580. Two Schizophrenia Neuroanatomical Signatures From the PHENOM Consortium and Their Association With Psychopathology, Cognition, and Genetics in the Population-Level Samples",
+      "link": "https://doi.org/10.1016/j.biopsych.2022.02.817",
+      "doi": "10.1016/j.biopsych.2022.02.817",
+      "status": 200,
+      "final": "https://linkinghub.elsevier.com/retrieve/pii/S0006322322009040",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2022",
+      "title": "Multi-scale semi-supervised clustering of brain images: deriving disease subtypes",
+      "link": "https://doi.org/10.1016/j.media.2021.102304",
+      "doi": "10.1016/j.media.2021.102304",
+      "status": 200,
+      "final": "https://linkinghub.elsevier.com/retrieve/pii/S1361841521003492",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2022",
+      "title": "Characterizing heterogeneity in neuroimaging, cognition, clinical symptoms, and genetics among patients with late-life depression",
+      "link": "https://doi.org/10.1001/jamapsychiatry.2022.0020",
+      "doi": "10.1001/jamapsychiatry.2022.0020",
+      "status": 403,
+      "final": "https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2789902",
+      "blocked": true,
+      "error": ""
+    },
+    {
+      "year": "2022",
+      "title": "CeNGEN Integrated mRNA data and bulk noncoding RNA lookup table",
+      "link": "https://doi.org/10.5281/zenodo.6426322",
+      "doi": "10.5281/zenodo.6426322",
+      "status": 200,
+      "final": "https://zenodo.org/records/6426323",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2021",
+      "title": "Visualizing the organization and differentiation of the male-specific nervous system of C. elegans",
+      "link": "https://doi.org/10.1242/dev.199687",
+      "doi": "10.1242/dev.199687",
+      "status": 403,
+      "final": "https://journals.biologists.com/dev/article/148/18/dev199687/272206/Visualizing-the-organization-and-differentiation",
+      "blocked": true,
+      "error": ""
+    },
+    {
+      "year": "2021",
+      "title": "Three-dimensional spike localization and improved motion correction for Neuropixels recordings",
+      "link": "https://papers.nips.cc/paper_files/paper/2021/hash/b950ea26ca12daae142bd74dba4427c8-Abstract.html",
+      "doi": "10.1101/2021.11.05.467503",
+      "status": 200,
+      "final": "https://papers.nips.cc/paper_files/paper/2021/hash/b950ea26ca12daae142bd74dba4427c8-Abstract.html",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2021",
+      "title": "Three Distinct Neuroanatomical Subtypes of Autism Spectrum Disorder, Revealed via Machine Learning, and Their Similarities With Schizophrenia Subtypes",
+      "link": "https://doi.org/10.1016/j.biopsych.2021.02.931",
+      "doi": "10.1016/j.biopsych.2021.02.931",
+      "status": 200,
+      "final": "https://linkinghub.elsevier.com/retrieve/pii/S0006322321010350",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2021",
+      "title": "The Prop1-like homeobox gene unc-42 specifies the identity of synaptically connected neurons",
+      "link": "https://doi.org/10.7554/elife.64903",
+      "doi": "10.7554/elife.64903",
+      "status": 200,
+      "final": "https://elifesciences.org/articles/64903",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2021",
+      "title": "Non-parametric vignetting correction for sparse spatial transcriptomics images",
+      "link": "https://doi.org/10.1007/978-3-030-87237-3_45",
+      "doi": "10.1007/978-3-030-87237-3_45",
+      "status": 200,
+      "final": "https://link.springer.com/chapter/10.1007/978-3-030-87237-3_45?error=cookies_not_supported&code=451c3a67-832a-44a9-bfcd-61ae431cb0b2",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2021",
+      "title": "Neuron matching in C. elegans with robust approximate linear regression without correspondence",
+      "link": "https://doi.org/10.1109/wacv48630.2021.00288",
+      "doi": "10.1109/wacv48630.2021.00288",
+      "status": 202,
+      "final": "https://ieeexplore.ieee.org/document/9423418/",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2021",
+      "title": "Neurocognitive and functional heterogeneity in depressed youth",
+      "link": "https://doi.org/10.1038/s41386-020-00871-w",
+      "doi": "10.1038/s41386-020-00871-w",
+      "status": 200,
+      "final": "https://www.nature.com/articles/s41386-020-00871-w?error=cookies_not_supported&code=4737c87e-41e4-47bc-a09c-36339840f603",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2021",
+      "title": "NeuroPAL: a multicolor atlas for Whole-Brain neuronal identification in C. elegans",
+      "link": "https://doi.org/10.1016/j.cell.2020.12.012",
+      "doi": "10.1016/j.cell.2020.12.012",
+      "status": 200,
+      "final": "https://linkinghub.elsevier.com/retrieve/pii/S0092867420316822",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2021",
+      "title": "NeuroPAL Microfluidic Chip Images, GCaMP, and dNMF Neuronal Activity",
+      "link": "https://doi.org/10.5281/zenodo.4516654",
+      "doi": "10.5281/zenodo.4516654",
+      "status": 200,
+      "final": "https://zenodo.org/records/4516655",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2021",
+      "title": "Molecular topography of an entire nervous system",
+      "link": "https://doi.org/10.1016/j.cell.2021.06.023",
+      "doi": "10.1016/j.cell.2021.06.023",
+      "status": 200,
+      "final": "https://linkinghub.elsevier.com/retrieve/pii/S0092867421007583",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2021",
+      "title": "Interaction of the Joining Region in Junctophilin-2 With the L-Type Ca2+ Channel Is Pivotal for Cardiac Dyad Assembly and Intracellular Ca2+ Dynamics",
+      "link": "https://doi.org/10.1161/circresaha.119.315715",
+      "doi": "10.1161/circresaha.119.315715",
+      "status": 403,
+      "final": "https://www.ahajournals.org/doi/10.1161/CIRCRESAHA.119.315715",
+      "blocked": true,
+      "error": ""
+    },
+    {
+      "year": "2021",
+      "title": "Decentralized Motion Inference and Registration of Neuropixel Data",
+      "link": "https://doi.org/10.1109/icassp39728.2021.9414145",
+      "doi": "10.1109/icassp39728.2021.9414145",
+      "status": 202,
+      "final": "https://ieeexplore.ieee.org/document/9414145/",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2020",
+      "title": "Unique homeobox codes delineate all the neuron classes of C. elegans",
+      "link": "https://doi.org/10.1038/s41586-020-2618-9",
+      "doi": "10.1038/s41586-020-2618-9",
+      "status": 200,
+      "final": "https://www.nature.com/articles/s41586-020-2618-9?error=cookies_not_supported&code=1b6f45e7-cb1d-440e-9cf4-8ff0ead248e8",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2020",
+      "title": "Two distinct neuroanatomical subtypes of schizophrenia revealed using machine learning",
+      "link": "https://doi.org/10.1093/brain/awaa025",
+      "doi": "10.1093/brain/awaa025",
+      "status": 403,
+      "final": "https://academic.oup.com/brain/article/143/3/1027/5758311",
+      "blocked": true,
+      "error": ""
+    },
+    {
+      "year": "2020",
+      "title": "Two Neuroanatomical Subtypes of Schizophrenia Defined by Multi-Site Machine Learning",
+      "link": "https://doi.org/10.1016/j.biopsych.2020.02.097",
+      "doi": "10.1016/j.biopsych.2020.02.097",
+      "status": 200,
+      "final": "https://linkinghub.elsevier.com/retrieve/pii/S0006322320302092",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2020",
+      "title": "Statistical Atlas of C. elegans Neurons",
+      "link": "https://doi.org/10.1007/978-3-030-59722-1_12",
+      "doi": "10.1007/978-3-030-59722-1_12",
+      "status": 200,
+      "final": "https://link.springer.com/chapter/10.1007/978-3-030-59722-1_12?error=cookies_not_supported&code=e6f94231-e3d5-448f-bf08-8f1857eda4e1",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2020",
+      "title": "Sinkhorn em: an expectation-maximization algorithm based on entropic optimal transport",
+      "link": "https://doi.org/10.48550/arxiv.2006.16548",
+      "doi": "10.48550/arxiv.2006.16548",
+      "status": 200,
+      "final": "https://arxiv.org/abs/2006.16548",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2020",
+      "title": "Probabilistic Joint Segmentation and Labeling of C. elegans Neurons",
+      "link": "https://doi.org/10.1007/978-3-030-59722-1_13",
+      "doi": "10.1007/978-3-030-59722-1_13",
+      "status": 200,
+      "final": "https://link.springer.com/chapter/10.1007/978-3-030-59722-1_13?error=cookies_not_supported&code=c2a35f1f-d5a5-4998-b035-f5085c89589b",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2020",
+      "title": "Neurostructural heterogeneity in youths with internalizing symptoms",
+      "link": "https://doi.org/10.1016/j.biopsych.2019.09.005",
+      "doi": "10.1016/j.biopsych.2019.09.005",
+      "status": 200,
+      "final": "https://linkinghub.elsevier.com/retrieve/pii/S0006322319317032",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2020",
+      "title": "Neurostructural Heterogeneity in Youth With Internalizing Symptoms",
+      "link": "https://doi.org/10.1016/j.biopsych.2020.02.096",
+      "doi": "10.1016/j.biopsych.2020.02.096",
+      "status": 200,
+      "final": "https://linkinghub.elsevier.com/retrieve/pii/S0006322320302080",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2020",
+      "title": "Neuroanatomical Dimensional Phenotypes of Schizophrenia: Expression in Youth With Psychosis-Spectrum Symptoms and Correlation With Cognition",
+      "link": "https://doi.org/10.1016/j.biopsych.2020.02.324",
+      "doi": "10.1016/j.biopsych.2020.02.324",
+      "status": 200,
+      "final": "https://linkinghub.elsevier.com/retrieve/pii/S0006322320304364",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2020",
+      "title": "NeuroPAL Data",
+      "link": "https://doi.org/10.5281/zenodo.3906529",
+      "doi": "10.5281/zenodo.3906529",
+      "status": 200,
+      "final": "https://zenodo.org/records/3906530",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2020",
+      "title": "MAGIC: Multi-scale heterogeneity analysis and clustering for brain diseases",
+      "link": "https://doi.org/10.1007/978-3-030-59728-3_66",
+      "doi": "10.1007/978-3-030-59728-3_66",
+      "status": 200,
+      "final": "https://link.springer.com/chapter/10.1007/978-3-030-59728-3_66?error=cookies_not_supported&code=151615be-1832-4221-b9f5-177b6c98ec4c",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2020",
+      "title": "Demixing Calcium Imaging Data in C. elegans via Deformable Non-negative Matrix Factorization",
+      "link": "https://doi.org/10.1007/978-3-030-59722-1_2",
+      "doi": "10.1007/978-3-030-59722-1_2",
+      "status": 200,
+      "final": "https://link.springer.com/chapter/10.1007/978-3-030-59722-1_2?error=cookies_not_supported&code=8fca1682-b1e9-4fe0-aea5-4c49fc2c7f5b",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2020",
+      "title": "A multidimensional neural maturation index reveals reproducible developmental patterns in children and adolescents",
+      "link": "https://doi.org/10.1523/jneurosci.2092-19.2019",
+      "doi": "10.1523/jneurosci.2092-19.2019",
+      "status": 403,
+      "final": "https://www.jneurosci.org/lookup/doi/10.1523/JNEUROSCI.2092-19.2019",
+      "blocked": true,
+      "error": ""
+    },
+    {
+      "year": "2019",
+      "title": "Wasserstein total variation filtering",
+      "link": "http://arxiv.org/abs/1910.10822",
+      "doi": "10.48550/arxiv.1910.10822",
+      "status": 200,
+      "final": "https://arxiv.org/abs/1910.10822",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2019",
+      "title": "Temporal Wasserstein non-negative matrix factorization for non-rigid motion segmentation and spatiotemporal deconvolution",
+      "link": "https://doi.org/10.48550/arxiv.1912.03463",
+      "doi": "10.48550/arxiv.1912.03463",
+      "status": 200,
+      "final": "https://arxiv.org/abs/1912.03463",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2019",
+      "title": "T195. Neuroanatomical heterogeneity of schizophrenia quantified via semi-supervised machine learning reveals two distinct subtypes: Results from the PHENOM consortium",
+      "link": "https://doi.org/10.1016/j.biopsych.2019.03.518",
+      "doi": "10.1016/j.biopsych.2019.03.518",
+      "status": 200,
+      "final": "https://linkinghub.elsevier.com/retrieve/pii/S0006322319306687",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2019",
+      "title": "Robust approximate linear regression without correspondence",
+      "link": "http://arxiv.org/abs/1906.00273",
+      "doi": "10.48550/arxiv.1906.00273",
+      "status": 200,
+      "final": "https://arxiv.org/abs/1906.00273",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2018",
+      "title": "Regionally discriminative multivariate statistical mapping",
+      "link": "https://doi.org/10.1109/isbi.2018.8363871",
+      "doi": "10.1109/isbi.2018.8363871",
+      "status": 202,
+      "final": "https://ieeexplore.ieee.org/document/8363871/",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2018",
+      "title": "MIDAS: Regionally linear multivariate discriminative statistical mapping",
+      "link": "https://doi.org/10.1016/j.neuroimage.2018.02.060",
+      "doi": "10.1016/j.neuroimage.2018.02.060",
+      "status": 200,
+      "final": "https://linkinghub.elsevier.com/retrieve/pii/S1053811918301678",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2018",
+      "title": "Generative discriminative models for multivariate inference and statistical mapping in medical imaging",
+      "link": "https://doi.org/10.1007/978-3-030-00931-1_62",
+      "doi": "10.1007/978-3-030-00931-1_62",
+      "status": 200,
+      "final": "https://link.springer.com/chapter/10.1007/978-3-030-00931-1_62?error=cookies_not_supported&code=bd13b0eb-2502-4f44-a916-2a09cadcbf19",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2017",
+      "title": "Heterogeneity of neuroanatomical patterns in prodromal Alzheimer’s disease: links to cognition, progression and biomarkers",
+      "link": "https://doi.org/10.1093/brain/aww319",
+      "doi": "10.1093/brain/aww319",
+      "status": 403,
+      "final": "https://academic.oup.com/brain/article-lookup/doi/10.1093/brain/aww319",
+      "blocked": true,
+      "error": ""
+    },
+    {
+      "year": "2017",
+      "title": "HYDRA: Revealing heterogeneity of imaging and genetic patterns through a multiple max-margin discriminative analysis framework",
+      "link": "https://doi.org/10.1016/j.neuroimage.2016.02.041",
+      "doi": "10.1016/j.neuroimage.2016.02.041",
+      "status": 200,
+      "final": "https://linkinghub.elsevier.com/retrieve/pii/S1053811916001506",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2016 & Older",
+      "title": "Supervised block sparse dictionary learning for simultaneous clustering and classification in computational anatomy",
+      "link": "https://doi.org/10.1007/978-3-319-10470-6_56",
+      "doi": "10.1007/978-3-319-10470-6_56",
+      "status": 200,
+      "final": "https://link.springer.com/chapter/10.1007/978-3-319-10470-6_56?error=cookies_not_supported&code=2229daed-33e4-40fd-bcaa-ad479b4a7206",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2016 & Older",
+      "title": "Structured outlier detection in neuroimaging studies with minimal convex polytopes",
+      "link": "https://doi.org/10.1007/978-3-319-46720-7_35",
+      "doi": "10.1007/978-3-319-46720-7_35",
+      "status": 200,
+      "final": "https://link.springer.com/chapter/10.1007/978-3-319-46720-7_35?error=cookies_not_supported&code=6d4a0add-c951-4867-8049-4d3dd1500435",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2016 & Older",
+      "title": "Nuquantus: Machine learning software for the characterization and quantification of cell nuclei in complex immunofluorescent tissue images",
+      "link": "https://doi.org/10.1038/srep23431",
+      "doi": "10.1038/srep23431",
+      "status": 200,
+      "final": "https://www.nature.com/articles/srep23431?error=cookies_not_supported&code=06397e3e-f6d3-40a2-b52d-1a8c4813c3cc",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2016 & Older",
+      "title": "Machine learning as a means toward precision diagnostics and prognostics",
+      "link": "https://doi.org/10.1016/b978-0-12-804076-8.00010-4",
+      "doi": "10.1016/b978-0-12-804076-8.00010-4",
+      "status": 200,
+      "final": "https://linkinghub.elsevier.com/retrieve/pii/B9780128040768000104",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2016 & Older",
+      "title": "Feature ranking based nested support vector machine ensemble for medical image classification",
+      "link": "https://doi.org/10.1109/isbi.2012.6235505",
+      "doi": "10.1109/isbi.2012.6235505",
+      "status": 202,
+      "final": "https://ieeexplore.ieee.org/document/6235505/",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2016 & Older",
+      "title": "Disentangling disease heterogeneity with max-margin multiple hyperplane classifier",
+      "link": "https://doi.org/10.1007/978-3-319-24553-9_86",
+      "doi": "10.1007/978-3-319-24553-9_86",
+      "status": 200,
+      "final": "https://link.springer.com/chapter/10.1007/978-3-319-24553-9_86?error=cookies_not_supported&code=e5f6040f-06eb-4988-bf54-91572f90f7cd",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2016 & Older",
+      "title": "Crowdsourced estimation of cognitive decline and resilience in Alzheimer's disease",
+      "link": "https://doi.org/10.1016/j.jalz.2016.02.006",
+      "doi": "10.1016/j.jalz.2016.02.006",
+      "status": 403,
+      "final": "https://alz-journals.onlinelibrary.wiley.com/doi/10.1016/j.jalz.2016.02.006",
+      "blocked": true,
+      "error": ""
+    },
+    {
+      "year": "2016 & Older",
+      "title": "Classifying medical images using morphological appearance manifolds",
+      "link": "https://doi.org/10.1109/isbi.2013.6556582",
+      "doi": "10.1109/isbi.2013.6556582",
+      "status": 202,
+      "final": "https://ieeexplore.ieee.org/document/6556582/",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "year": "2016 & Older",
+      "title": "Automated Characterization and Quantification of Cardiomyocyte Proliferation and Apoptosis in Post Myocardial Infarction Tissue Images",
+      "link": "https://doi.org/10.1161/res.119.suppl_1.28",
+      "doi": "10.1161/res.119.suppl_1.28",
+      "status": 403,
+      "final": "https://www.ahajournals.org/doi/10.1161/res.119.suppl_1.28",
+      "blocked": true,
+      "error": ""
+    }
+  ]
+}

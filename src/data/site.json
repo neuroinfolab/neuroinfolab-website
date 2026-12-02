@@ -244,6 +244,22 @@
       "url": "https://neurips.cc/virtual/2026/poster/150561"
     },
     {
+      "year": "2026",
+      "title": "A transcriptomic axis aligns with in vivo functional dynamics in hippocampal inhibitory circuits",
+      "authors": "Hyun Choong Yong, Stephanie A. Herrlinger, Margaret E. Conde Paredes, Cliodhna K. O’Toole, Juyoun Yoo, Bovey Y. Rao, Tiberiu S. Mihaila, Jingcheng Shi, Subhrajit Dey, Erdem Varol, Attila Losonczy",
+      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "doi": "10.64898/2026.04.07.716935",
+      "url": "https://doi.org/10.64898/2026.04.07.716935"
+    },
+    {
+      "year": "2026",
+      "title": "Age-related changes in behavioural and neural variability in a decision-making task",
+      "authors": "Fenying Zang, Anup Khanal, Sonja Förster, Larry F. Abbott, Luigi Acerbi, Valeria Aguillon-Rodriguez, Mandana Ahmadi, Jaweria Amjad, Dora E. Angelaki, Jaime Arlandis, Zoe C. Ashwood, Kush Banga, Hailey Barrell, Hannah M. Bayer, Brandon Benson, Julius Benson, Jai Bhagat, Dan Birman, Niccolò Bonacchi, Kcénia Bougrova, Julien Boussard, Sebastian A. Bruijns, E. Kelly Buchanan, Robert A. A. Campbell, Matteo Carandini, Joana Catarino, Fanny Cazettes, Gaelle A. Chapuis, Davide Crombie, Yang Dan, M. Felicia Davatolhagh, Peter Dayan, Sophie Denève, Eric E. J. DeWitt, Tatiana A. Engel, Michele Fabbri, Mayo Faulkner, Robert N. Fetcho, Ila Fiete, Charles Findling, Laura Freitas-Silva, Surya Ganguli, Berk Gerçek, Naureen Ghani, Ivan Gordeliy, Laura M. Haetzel, Kenneth D. Harris, Michael Häusser, Naoki Hiratani, Sonja B. Hofer, Fei Hu, Felix Huber, Julia M. Huntenburg, Cole Hurwitz, Christopher S. Krasniak, Sanjukta Krishnagopal, Michael Krumin, Debottam Kundu, Agnès Landemard, Christopher Langdon, Christopher Langfield, Inês C. Laranjeira, Peter E. Latham, Petrina Lau, Hyun Dong Lee, Ari Liu, Zachary F. Mainen, Amalia Makri-Cottington, Hernando Martínez Vergara, Brenna McMannon, Isaiah McRoberts, Guido T. Meijer, Maxwell D Melin, Leenoy Meshulam, Kim Miller, Nathaniel J Miska, Catalin Mitelut, Zeinab Mohammadi, Thomas D. Mrsic‐Flogel, Masayoshi Murakami, Jean‐Paul Noel, Kai Nylund, Farideh Oloomi, Alejandro Pan-Vazquez, Liam Paninski, Sabrina Perrenoud, Alberto Pezzotta, Samuel Picard, Jonathan W. Pillow, Alexandre Pouget, Carolina Quadrado, Pranav Rai, Georg Raiser, Florian Rau, Cyrille Rossant, Noam Roth, Nicholas A. Roy, Kamron Saniee, Rylan Schaeffer, Michael M. Schartner",
+      "venue": "Nature Communications",
+      "doi": "10.1038/s41467-026-74227-1",
+      "url": "https://doi.org/10.1038/s41467-026-74227-1"
+    },
+    {
       "year": "2025",
       "title": "Predicting Functional Brain Connectivity with Context-Aware Deep Neural Networks",
       "authors": "A Ratzan, S Goel, J Wen, C Davatzikos, E Varol",
@@ -310,6 +326,38 @@
       "venue": "Neuroscience Applied 4, 105433"
     },
     {
+      "year": "2025",
+      "title": "A brain-wide map of neural activity during complex behaviour",
+      "authors": "Leenoy Meshulam, Dora E. Angelaki, Julius Benson, Isaiah McRoberts, Jean‐Paul Noel, Jaime Arlandis, Niccolò Bonacchi, Kcénia Bougrova, Joana A. Catarino, Fanny Cazettes, Davide Crombie, Eric E. J. DeWitt, Laura Freitas-Silva, Inês C. Laranjeira, Zachary F. Mainen, Guido T. Meijer, Pranav Rai, Georg Raiser, Florian Rau, Michael M. Schartner, Olivier Winter, Anne E Urai, Valeria Aguillon-Rodriguez, Cristian Soitu, Anthony M. Zador, Christopher S. Krasniak, Yang Dan, Fei Hu, Brandon Benson, Surya Ganguli, Luigi Acerbi, Gaelle A. Chapuis, Charles Findling, Berk Gerçek, Felix Huber, Alexandre Pouget, Hailey Barrell, Dan Birman, Kim Miller, Kai Nylund, Noam Roth, Nicholas A. Steinmetz, Matthew Tucker, Kenneth C. C. Yang, Ila Fiete, Ari Liu, Rylan Schaeffer, Anne K. Churchland, M. Felicia Davatolhagh, Anup Khanal, Maxwell D Melin, Masayoshi Murakami, Sophie Denève, Ivan Gordeliy, Mandana Ahmadi, Jaweria Amjad, Naoki Hiratani, Sanjukta Krishnagopal, Peter E. Latham, Alberto Pezzotta, Zekai Xu, Kush Banga, Jai Bhagat, Mayo Faulkner, Kenneth D. Harris, Michael Krumin, Samuel Picard, Carolina Quadrado, Cyrille Rossant, Miles J. Wells, Lauren E. Wool, Matteo Carandini, Agnès Landemard, Karolina Z. Socha, Sebastian A. Bruijns, Peter Dayan, Julia M. Huntenburg, Debottam Kundu, Farideh Oloomi, Charline Tessereau, Zoe C. Ashwood, Tatiana A. Engel, Robert N. Fetcho, Laura M. Haetzel, Christopher Langdon, Brenna McMannon, Zeinab Mohammadi, Alejandro Pan-Vazquez, Jonathan W. Pillow, Nicholas A. Roy, Yan-Liang Shi, Ilana B. Witten, Robert A. A. Campbell, Naureen Ghani, Sonja B. Hofer, Hernando Martínez Vergara, Nathaniel J Miska, Thomas D. Mrsic‐Flogel, Steven Jon West, Yaxuan Yang",
+      "venue": "Nature",
+      "doi": "10.1038/s41586-025-09235-0",
+      "url": "https://doi.org/10.1038/s41586-025-09235-0"
+    },
+    {
+      "year": "2025",
+      "title": "A gene expression atlas of a juvenile nervous system",
+      "authors": "Seth R. Taylor, Claire E. Olson, Lidia Ripoll-Sánchez, Giulio Valperga, Rebecca D. McWhirter, S. Barney, Alexander Atkinson, Sidharth Goel, Alexis Weinreb, Andrew J. Hardin, Alexis Rolfson, Jacob Pattee, G. Robert Aguilar, Daniel M. Merritt, Matthew Eroglu, Maryam Majeed, Ethan Grundvig, E. Child, Isabel Beets, Petra E. Vértes, William R Schafer, Erdem Varol, Marc Hammarlund, Oliver Hobert, David M. Miller",
+      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "doi": "10.1101/2025.11.21.689793",
+      "url": "https://doi.org/10.1101/2025.11.21.689793"
+    },
+    {
+      "year": "2025",
+      "title": "CellSpliceNet for Interpretable Multimodal Modeling of Alternative Splicing Across Neurons in C. elegans",
+      "authors": "Smita Krishnaswamy, Arman Afrasiyabi, Jake Kovalic, Chen Liu, Egbert Castro, Alexis Weinreb, Erdem Varol, David M. Miller, Marc Hammarlund",
+      "venue": "Research Square",
+      "doi": "10.21203/rs.3.rs-7609872/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-7609872/v1"
+    },
+    {
+      "year": "2025",
+      "title": "Sex‐specific patterns of a machine learning‐derived Alzheimer's brain atrophy imaging signature in participants without diagnosed cognitive impairment: A multi‐cohort study",
+      "authors": "Filippos Anagnostakis, Mehrshad Saadatinia, Sarah Ko, Erdem Varol, Despina Kontos, Ajay Kumar Gupta, Adam M Brickman, Li Shen, Güray Erus, Haochang Shou, Ye Tian, Andrew Zalesky, Christos A. Davatzikos, Susan M. Resnick, Junhao Wen",
+      "venue": "Alzheimer s & Dementia",
+      "doi": "10.1002/alz70856_098833",
+      "url": "https://doi.org/10.1002/alz70856_098833"
+    },
+    {
       "year": "2024",
       "title": "Genetic and clinical correlates of two neuroanatomical AI dimensions in the Alzheimer’s disease continuum",
       "authors": "J Wen, Z Yang, IM Nasrallah, Y Cui, G Erus, D Srinivasan, A Abdulkadir, ..., E Varol",
@@ -321,6 +369,14 @@
       "title": "Disorganized Inhibitory Dynamics in Hippocampal area CA1 of 22q11.2 Deletion Mutant Mice",
       "authors": "SA Herrlinger, BY Rao, MEC Paredes, AL Tuttman, H Arain, E Varol,...",
       "venue": "bioRxiv, 2024.04.28.591464"
+    },
+    {
+      "year": "2024",
+      "title": "Lightning Pose: improved animal pose estimation via semi-supervised learning, Bayesian ensembling and cloud-native open-source tools",
+      "authors": "Dan Biderman, Matthew R Whiteway, Cole Hurwitz, Nicholas Greenspan, Robert S. Lee, Ankit Vishnubhotla, Richard Warren, Federico Pedraja, Dillon Noone, Michael M. Schartner, Julia M. Huntenburg, Anup Khanal, Guido T. Meijer, Jean‐Paul Noel, Alejandro Pan-Vazquez, Karolina Z. Socha, Anne E Urai, Larry Abbot, Luigi Acerbi, Valeria Aguillon-Rodriguez, Mandana Ahmadi, Jaweria Amjad, Dora E. Angelaki, Jaime Arlandis, Zoe C. Ashwood, Kush Banga, Hailey Barrell, Hannah M. Bayer, Brandon Benson, Julius Benson, Jai Bhagat, Dan Birman, Niccolò Bonacchi, Kcénia Bougrova, Julien Boussard, Sebastian A. Bruijns, E. Kelly Buchanan, Robert A. A. Campbell, Matteo Carandini, Joana A. Catarino, Fanny Cazettes, Gaelle A. Chapuis, Anne K. Churchland, Yang Dan, M. Felicia Davatolhagh, Peter Dayan, Sophie Denève, Eric E. J. DeWitt, Ling Liang Dong, Tatiana A. Engel, Michele Fabbri, Mayo Faulkner, Robert N. Fetcho, Ila Fiete, Charles Findling, Laura Freitas-Silva, Surya Ganguli, Berk Gerçek, Naureen Ghani, Ivan Gordeliy, Laura M. Haetzel, Kenneth D. Harris, Michael Häusser, Naoki Hiratani, Sonja B. Hofer, Fei Hu, Felix Huber, Cole Hurwitz, Anup Khanal, Christopher S. Krasniak, Sanjukta Krishnagopal, Michael Krumin, Debottam Kundu, Agnès Landemard, Christopher Langdon, Christopher Langfield, Inês C. Laranjeira, Peter E. Latham, Petrina Lau, Hyun Dong Lee, Ari Liu, Zachary F. Mainen, Amalia Makri-Cottington, Hernando Martínez Vergara, Brenna McMannon, Isaiah McRoberts, Guido T. Meijer, Maxwell D Melin, Leenoy Meshulam, Kim Miller, Nathaniel J Miska, Catalin Mitelut, Zeinab Mohammadi, Thomas D. Mrsic‐Flogel, Masayoshi Murakami, Jean‐Paul Noel, Kai Nylund, Farideh Oloomi, Alejandro Pan-Vazquez, Liam Paninski",
+      "venue": "Nature Methods",
+      "doi": "10.1038/s41592-024-02319-1",
+      "url": "https://doi.org/10.1038/s41592-024-02319-1"
     },
     {
       "year": "2023",
@@ -354,7 +410,8 @@
       "title": "Robust online multiband drift estimation in electrophysiology data",
       "authors": "C Windolf, AC Paulk, Y Kfir, E Trautmann, D Meszéna, W Muñoz, ..., E Varol",
       "venue": "ICASSP 2023-2023 IEEE International Conference on Acoustics, Speech and …; ICASSP 2023.",
-      "note": "Top 3% of papers"
+      "note": "Top 3% of papers",
+      "doi": "10.1109/icassp49357.2023.10095487"
     },
     {
       "year": "2023",
@@ -374,6 +431,22 @@
       "title": "Subtyping brain diseases from imaging data",
       "authors": "J Wen, E Varol, Z Yang, G Hwang, D Dwyer, AF Kazerooni, PA Lalousis,...",
       "venue": "Machine Learning for Brain Disorders, 491-510"
+    },
+    {
+      "year": "2023",
+      "title": "A modular architecture for organizing, processing and sharing neurophysiology data",
+      "authors": "Luigi Acerbi, Valeria Aguillon-Rodriguez, Mandana Ahmadi, Jaweria Amjad, Dora E. Angelaki, Jaime Arlandis, Zoe C. Ashwood, Kush Banga, Hailey Barrell, Hannah M. Bayer, Julius Benson, Brandon Benson, Jai Bhagat, Daniel Birman, Kcénia Bougrova, Julien Boussard, Sebastian A. Bruijns, Matteo Carandini, Joana Catarino, Fanny Cazettes, Yang Dan, Felicia Davatolagh, Peter Dayan, Sophie Denève, Ling Liang Dong, Tatiana A. Engel, Michele Fabbri, Ila Fiete, Charles Findling, Laura Freitas-Silva, Surya Ganguli, Berk Gerçek, Naureen Ghani, Ivan Gordeliy, Laura M. Haetzel, Michael Häusser, Naoki Hiratani, Sonja B. Hofer, Fei Hu, Felix Huber, Cole Hurwitz, Anup Khanal, Christopher S. Krasniak, Sanjukta Krishnagopal, Michael Krumin, Christopher Langdon, Peter E. Latham, Petrina Lau, Hyun Lee, Ari Liu, Zachary F. Mainen, Hernando Martínez Vergara, Conor Mcgrory, Brenna McMannon, Guido T. Meijer, Maxwell D Melin, Leenoy Meshulam, Nathaniel J Miska, Catalin Mitelut, Zeinab Mohammadi, Thomas D. Mrsic‐Flogel, Masayoshi Murakami, Jean‐Paul Noel, Kai Nylund, Alex Pan Vazquez, Liam Paninski, Alberto Pezzotta, Samuel Picard, Jonathan W. Pillow, Alexandre Pouget, Noam Roth, Nicholas A. Roy, Kamron Saniee, Rylan Schaeffer, Yan-Liang Shi, Karolina Z. Socha, Cristian Soitu, Karel Svoboda, Marsa Taheri, Charline Tessereau, Anne E Urai, Erdem Varol, Miles J. Wells, Matthew R Whiteway, Charles Windolf, Ilana B. Witten, Lauren E. Wool, Anthony M. Zador, Niccolò Bonacchi, Gaelle A. Chapuis, Anne K. Churchland, Eric E. J. DeWitt, Mayo Faulkner, Kenneth D Harris, Julia M. Huntenburg, Max Hunter, Inês C. Laranjeira, Cyrille Rossant, Maho Sasaki, Michael M. Schartner",
+      "venue": "Nature Methods",
+      "doi": "10.1038/s41592-022-01742-6",
+      "url": "https://doi.org/10.1038/s41592-022-01742-6"
+    },
+    {
+      "year": "2023",
+      "title": "Neuroimaging-AI endophenotypes reveal underlying mechanisms and genetic factors contributing to progression and development of four brain disorders",
+      "authors": "Wen J, Skampardoni I, Tian YE, Yang Z, Cui Y, Erus G, Hwang G, Varol E, Boquet-Pujadas A, Chand GB, Nasrallah I, Satterthwaite TD, Shou H, Shen L, Toga AW, Zalesky A, Davatzikos C.",
+      "venue": "medRxiv",
+      "doi": "10.1101/2023.08.16.23294179",
+      "url": "https://doi.org/10.1101/2023.08.16.23294179"
     },
     {
       "year": "2022",
@@ -531,7 +604,8 @@
       "year": "2020",
       "title": "Neurostructural Heterogeneity in Youth With Internalizing Symptoms",
       "authors": "A Kaczkurkin, A Sotiras, E Baller, R Barzilay, ME Calkins, G Chand, Z Cui, ..., E Varol",
-      "venue": "Biological Psychiatry 87 (9), S28"
+      "venue": "Biological Psychiatry 87 (9), S28",
+      "doi": "10.1016/j.biopsych.2020.02.096"
     },
     {
       "year": "2020",
@@ -580,6 +654,22 @@
       "title": "T195. Neuroanatomical heterogeneity of schizophrenia quantified via semi-supervised machine learning reveals two distinct subtypes: Results from the PHENOM consortium",
       "authors": "GB Chand, DB Dwyer, G Erus, A Sotiras, E Varol, D Srinivasan, RC Gur,...",
       "venue": "Biological Psychiatry 85 (10), S205-S206"
+    },
+    {
+      "year": "2019",
+      "title": "Robust approximate linear regression without correspondence",
+      "authors": "Amin Nejatbakhsh, Erdem Varol",
+      "venue": "arXiv",
+      "doi": "10.48550/arxiv.1906.00273",
+      "url": "http://arxiv.org/abs/1906.00273"
+    },
+    {
+      "year": "2019",
+      "title": "Wasserstein total variation filtering",
+      "authors": "Erdem Varol, Amin Nejatbakhsh",
+      "venue": "arXiv",
+      "doi": "10.48550/arxiv.1910.10822",
+      "url": "http://arxiv.org/abs/1910.10822"
     },
     {
       "year": "2018",
