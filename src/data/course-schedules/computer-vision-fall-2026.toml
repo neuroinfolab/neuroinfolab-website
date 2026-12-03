@@ -182,6 +182,12 @@ topic = "Guest Lecture: Neel Dey"
 label = "Lecture 12"
 href = "https://docs.google.com/presentation/d/1mx-9WrVPAenBiibCusgf7n0UygDvNn98WxKruNeef2I/edit?slide=id.p#slide=id.p"
 
+[[schedule.materials]]
+label = "Codelab 12"
+href = "https://colab.research.google.com/drive/11W6vNdTudVs1FxdMM8e2xN1JIRQVQ3QP?authuser=1"
+
+
+
 [[schedule]]
 date = "December 10, 2026"
 topic = "Guest Lecture: Robert Kruger"
