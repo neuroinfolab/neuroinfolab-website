@@ -178,6 +178,10 @@ topic = "THANKSGIVING"
 date = "December 3, 2026"
 topic = "Guest Lecture: Neel Dey"
 
+[[schedule.materials]]
+label = "Lecture 12"
+href = "https://docs.google.com/presentation/d/1mx-9WrVPAenBiibCusgf7n0UygDvNn98WxKruNeef2I/edit?slide=id.p#slide=id.p"
+
 [[schedule]]
 date = "December 10, 2026"
 topic = "Guest Lecture: Robert Kruger"
