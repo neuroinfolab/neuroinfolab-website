@@ -225,69 +225,110 @@ const motion = [
 
 const life = [
   {
-    full: '/img/life/whiteboard-1.jpg',
-    thumb: '/img/life/whiteboard-1_sm.jpg',
+    full: '/img/life/group-meeting-talk-2026-12-02.webp',
+    thumb: '/img/life/group-meeting-talk-2026-12-02_sm.webp',
+    alt: 'Sidharth Goel and Alexander Ratzan presenting at the weekly group meeting',
+  },
+  {
+    full: '/img/life/sfn-poster-2026.webp',
+    thumb: '/img/life/sfn-poster-2026_sm.webp',
+    alt: "Alexander Ratzan and Sidharth Goel with the lab's functional connectivity poster at SfN 2026",
+  },
+  {
+    full: '/img/life/thanksgiving-dinner.webp',
+    thumb: '/img/life/thanksgiving-dinner_sm.webp',
+    alt: 'Lab Thanksgiving dinner',
+  },
+  {
+    full: '/img/life/sfn-poster-alex.webp',
+    thumb: '/img/life/sfn-poster-alex_sm.webp',
+    alt: "Alexander Ratzan presenting the lab's poster at SfN 2026",
+  },
+  {
+    full: '/img/life/sfn-poster-lfp2vec.webp',
+    thumb: '/img/life/sfn-poster-lfp2vec_sm.webp',
+    alt: 'Presenting the LFP2Vec poster at SfN 2026',
+  },
+  {
+    full: '/img/life/poster-margaret-zuckerman.webp',
+    thumb: '/img/life/poster-margaret-zuckerman_sm.webp',
+    alt: 'Margaret Conde Paredes presenting a poster on neuronal identity in the mouse hippocampus at the Columbia Zuckerman Institute',
+    portrait: true,
+  },
+  {
+    full: '/img/life/thanksgiving-dinner-subway.webp',
+    thumb: '/img/life/thanksgiving-dinner-subway_sm.webp',
+    alt: 'Riding the subway to Thanksgiving dinner',
+  },
+  {
+    full: '/img/life/whiteboard-1.webp',
+    thumb: '/img/life/whiteboard-1_sm.webp',
     alt: 'Working at the whiteboard in the lab',
   },
   {
-    full: '/img/life/class-winners-1.jpg',
-    thumb: '/img/life/class-winners-1_sm.jpg',
+    full: '/img/life/class-winners-1.webp',
+    thumb: '/img/life/class-winners-1_sm.webp',
     alt: 'Neuroinformatics class: Project 1 winners',
   },
   {
-    full: '/img/life/pumpkins.jpg',
-    thumb: '/img/life/pumpkins_sm.jpg',
+    full: '/img/life/pumpkins.webp',
+    thumb: '/img/life/pumpkins_sm.webp',
     alt: 'Lab outing: pumpkin picking',
   },
   {
-    full: '/img/life/whiteboard-3.jpg',
-    thumb: '/img/life/whiteboard-3_sm.jpg',
+    full: '/img/life/whiteboard-3.webp',
+    thumb: '/img/life/whiteboard-3_sm.webp',
     alt: 'Derivations on the lab whiteboard',
   },
   {
-    full: '/img/life/lab-meeting.jpg',
-    thumb: '/img/life/lab-meeting_sm.jpg',
+    full: '/img/life/lab-meeting.webp',
+    thumb: '/img/life/lab-meeting_sm.webp',
     alt: 'Lab meeting with pastries',
   },
   {
-    full: '/img/life/picnic.jpg',
-    thumb: '/img/life/picnic_sm.jpg',
+    full: '/img/life/picnic.webp',
+    thumb: '/img/life/picnic_sm.webp',
     alt: 'Lab picnic',
   },
   {
-    full: '/img/life/whiteboard-2.jpg',
-    thumb: '/img/life/whiteboard-2_sm.jpg',
+    full: '/img/life/whiteboard-2.webp',
+    thumb: '/img/life/whiteboard-2_sm.webp',
     alt: 'Lab discussion around the whiteboard',
   },
   {
-    full: '/img/life/class-winners-2.jpg',
-    thumb: '/img/life/class-winners-2_sm.jpg',
+    full: '/img/life/class-winners-2.webp',
+    thumb: '/img/life/class-winners-2_sm.webp',
     alt: 'Neuroinformatics class: Project 2 winners',
   },
   {
-    full: '/img/life/lab-meeting-2.jpg',
-    thumb: '/img/life/lab-meeting-2_sm.jpg',
+    full: '/img/life/lab-meeting-2.webp',
+    thumb: '/img/life/lab-meeting-2_sm.webp',
     alt: 'Lab meeting at 370 Jay Street',
   },
   {
-    full: '/img/life/group-2026.jpg',
-    thumb: '/img/life/group-2026_sm.jpg',
+    full: '/img/life/group-2026.webp',
+    thumb: '/img/life/group-2026_sm.webp',
     alt: 'Lab members sitting outside 370 Jay Street',
   },
   {
-    full: '/img/life/class-group-1.jpg',
-    thumb: '/img/life/class-group-1_sm.jpg',
+    full: '/img/life/class-group-1.webp',
+    thumb: '/img/life/class-group-1_sm.webp',
     alt: 'Neuroinformatics class group photo in the classroom',
   },
   {
-    full: '/img/life/class-group-2.jpg',
-    thumb: '/img/life/class-group-2_sm.jpg',
+    full: '/img/life/class-group-2.webp',
+    thumb: '/img/life/class-group-2_sm.webp',
     alt: 'Neuroinformatics class group photo after lecture',
   },
   {
-    full: '/img/life/class-group-3.jpg',
-    thumb: '/img/life/class-group-3_sm.jpg',
+    full: '/img/life/class-group-3.webp',
+    thumb: '/img/life/class-group-3_sm.webp',
     alt: 'Neuroinformatics class group photo with pizza',
+  },
+  {
+    full: '/img/life/first-lab-selfie.webp',
+    thumb: '/img/life/first-lab-selfie_sm.webp',
+    alt: "The lab's first group selfie outside the restaurant",
   },
 ];
 ---
@@ -461,31 +502,21 @@ const life = [
         </div>
 
         <div class="life-gallery" data-life-gallery>
-          <ul class="gallery" id="life-gallery">
+          <ul class="gallery" id="life-gallery" tabindex="0" aria-label="Lab life photos">
             {life.map((photo) => (
-              <li>
+              <li class={photo.portrait ? 'is-portrait' : undefined}>
                 <a href={url(photo.full)} target="_blank" rel="noopener noreferrer">
                   <img
                     src={url(photo.thumb)}
                     alt={photo.alt}
                     loading="lazy"
-                    width="720"
-                    height="540"
+                    width={photo.portrait ? 1080 : 1440}
+                    height={photo.portrait ? 1440 : 1080}
                   />
                 </a>
               </li>
             ))}
           </ul>
-          <button
-            class="life-more-toggle"
-            type="button"
-            data-life-toggle
-            aria-expanded="false"
-            aria-controls="life-gallery"
-            hidden
-          >
-            <span data-life-label>See all photos</span>
-          </button>
         </div>
       </div>
     </section>
@@ -881,30 +912,135 @@ const life = [
     const lifeGallery = document.querySelector('[data-life-gallery]');
 
     if (lifeGallery) {
-      const list = lifeGallery.querySelector('.gallery');
-      const toggle = lifeGallery.querySelector('[data-life-toggle]');
-      const label = lifeGallery.querySelector('[data-life-label]');
-      const mobile = window.matchMedia('(max-width: 700px)');
-      let expanded = false;
+      const track = lifeGallery.querySelector('.gallery');
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+      const originals = [...track.children];
+      const SPEED = 30;
 
-      const render = () => {
-        const isMobile = mobile.matches;
-        if (!isMobile) expanded = false;
+      // Pad both sides with clones so the strip can roll either direction
+      // and the last photo always flows back into the first.
+      const before = document.createDocumentFragment();
+      const after = document.createDocumentFragment();
 
-        lifeGallery.classList.toggle('is-enhanced', isMobile);
-        list.classList.toggle('is-expanded', isMobile && expanded);
-        toggle.hidden = !isMobile;
-        toggle.setAttribute('aria-expanded', String(isMobile && expanded));
-        label.textContent = expanded ? 'Show fewer photos' : 'See all photos';
+      for (const item of originals) {
+        for (const fragment of [before, after]) {
+          const clone = item.cloneNode(true);
+          clone.setAttribute('aria-hidden', 'true');
+          clone.querySelectorAll('a').forEach((link) => link.setAttribute('tabindex', '-1'));
+          fragment.append(clone);
+        }
+      }
+
+      track.prepend(before);
+      track.append(after);
+
+      let period = 0;
+      let pos = 0;
+      let expected = 0;
+      let reduced = reduceMotion.matches;
+      let hovering = false;
+      let focused = false;
+      let interacting = false;
+      let visible = false;
+      let resumeTimer = 0;
+      let last = 0;
+
+      const wrap = (value) => period + (((value - period) % period) + period) % period;
+
+      const measure = () => {
+        period = originals[0].offsetLeft - track.firstElementChild.offsetLeft;
+        if (!period) return;
+        // Keep the viewport on the real (middle) set of photos.
+        pos = wrap(pos || period);
+        expected = Math.round(pos);
+        track.scrollLeft = expected;
       };
 
-      toggle.addEventListener('click', () => {
-        expanded = !expanded;
-        render();
+      measure();
+
+      const resume = () => {
+        interacting = false;
+        resumeTimer = 0;
+      };
+
+      const hold = () => {
+        interacting = true;
+        window.clearTimeout(resumeTimer);
+        resumeTimer = window.setTimeout(resume, 2400);
+      };
+
+      lifeGallery.addEventListener('pointerenter', () => {
+        hovering = true;
+      });
+      lifeGallery.addEventListener('pointerleave', () => {
+        hovering = false;
+      });
+      track.addEventListener('focusin', () => {
+        focused = true;
+      });
+      track.addEventListener('focusout', () => {
+        focused = false;
+      });
+      track.addEventListener('pointerdown', hold);
+      track.addEventListener('wheel', hold, { passive: true });
+      track.addEventListener('touchstart', hold, { passive: true });
+
+      track.addEventListener(
+        'scroll',
+        () => {
+          let actual = track.scrollLeft;
+
+          // Seamless wrap when the strip rolls past either end.
+          if (period && (actual < period || actual >= 2 * period)) {
+            actual = wrap(actual);
+            pos = actual;
+            expected = Math.round(actual);
+            track.scrollLeft = actual;
+            return;
+          }
+
+          const rounded = Math.round(actual);
+          // Resync only when something other than our own write moved it.
+          if (Math.abs(rounded - expected) > 2) pos = actual;
+          expected = rounded;
+        },
+        { passive: true },
+      );
+
+      new ResizeObserver(measure).observe(track);
+
+      // Only advance while the strip is on screen, so it starts at the first
+      // photo when the section is reached instead of drifting in the background.
+      new IntersectionObserver(
+        ([entry]) => {
+          visible = entry.isIntersecting;
+        },
+        { threshold: 0.2 },
+      ).observe(lifeGallery);
+
+      reduceMotion.addEventListener('change', (event) => {
+        reduced = event.matches;
       });
 
-      mobile.addEventListener('change', render);
-      render();
+      const step = (now) => {
+        const delta = Math.min(64, now - last || 16);
+        last = now;
+
+        if (!reduced && !hovering && !focused && !interacting && visible && !document.hidden) {
+          pos += (SPEED * delta) / 1000;
+          if (pos >= 2 * period) pos -= period;
+          const target = Math.round(pos);
+          if (target !== expected) {
+            expected = target;
+            track.scrollLeft = target;
+          }
+        }
+
+        requestAnimationFrame(step);
+      };
+
+      last = performance.now();
+      requestAnimationFrame(step);
     }
   </script>
 </Base>
